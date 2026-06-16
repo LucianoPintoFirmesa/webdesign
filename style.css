@@ -1,0 +1,433 @@
+h1 {
+    text-align: center;
+    border: 35px double #000000;
+    font-weight: 100;
+    height: 800;
+}
+    
+body {
+    background: #ADFF2F
+}
+
+
+/*font-family:  sans-serif;
+    
+}
+
+.fontgil {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+{
+    */
+
+
+.playwrite-nz-guides-regular {
+    font-family: "Playwrite NZ Guides", cursive;
+    font-weight: 600;
+    font-style: normal;
+}
+
+h2 {
+    text-align: center;
+    border: 35px dotted #000000;
+    font-weight: 100;
+    height: 300;
+}
+
+
+#banner {
+    width: 100%;
+}
+
+
+p {
+    text-align: center;
+    font-size: 150%;
+    background: id="CCCCCC"
+}
+
+.imagem06 {
+    width: 100%; opacity: 0.3; transition: 400ms;
+}
+
+.imagem06:hover { opacity: 1;}
+
+h3 {
+    text-align: center;
+    border: 35px solid #000000;
+    font-weight: 100;
+    height: 300;
+}
+
+p {
+    text-align: center;
+    font-size: 150%;
+    background: id="CCCCCC"
+}
+
+.imagem02 {
+    width: 100%; opacity: 0.3; transition: 400ms;
+}
+
+h4 {
+    text-align: center;
+    border: 35px dashed #000000;
+    font-weight: 100;
+    height: 300;
+}
+
+p {
+    text-align: center;
+    font-size: 150%;
+    background: id="CCCCCC"
+}
+
+
+.caixa {
+    position: relative;
+    width: 940px;
+    margin: 0 auto;
+}
+
+nav {
+    position: absolute;
+    top: 90px;
+    right: 50px;
+}
+
+nav li {
+    display: inline;
+    text-align: center;
+    width: 30;
+    vertical-align: top;
+    background: #0a8653;
+    margin: 0 0 0 15%;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+
+nav li ul { position: absolute;
+	 		top: 30px; left: 80;
+			background-color: #FFFFFF;
+			display: none;
+}
+
+nav li:hover ul { display: block;}
+
+nav li ul li { 
+	display: block; 
+	width: 200px;
+}
+
+
+nav a:hover {
+	color:#C78C19;
+	text-decoration: underline;
+}
+
+
+nav a {
+    text-transform: uppercase;
+    color: #000000;
+    font-weight: bold;
+    font-style: 22px;
+    text-decoration: none;
+}
+
+.video {text-align: center; width: 940px;
+        background: radial-gradient(red,rgb(233, 233, 7),rgb(136, 6, 136),rgb(60, 12, 172));
+}
+
+
+main {
+    width: 50px;
+    margin: 20%;
+}
+
+form {
+    margin: 20px 0;
+}
+
+form label,
+form p {
+    display: block;
+    text-align: right;
+    font-size: 40px;
+    margin: 0 0 10px;
+}
+
+.input-padrao {
+    display: block;
+    margin: 0 0 40px;
+    padding: 20px 30px;
+    width: 60%;
+}
+
+.checkbox {
+    margin: 40px 20px; color: brown;
+}
+
+form input,
+form textarea {
+    display: block;
+    margin: 50px 50px 20px;
+    padding: 30px 40px;
+    width: 80%;
+}
+
+
+.testeclasse {
+    display: inline-block;
+    margin: 10px;
+    color: #bf1de7;
+}
+
+#testeid {
+    color: blueviolet;
+}
+
+form label,
+form legend {
+    display: flex;
+    font-size: 30px;
+    margin-top: 0 0 10px;
+}
+
+.enviar {
+    width: 60%;
+    padding: 20px 10px;
+    background: rgb(235, 201, 10);
+    color: blueviolet;
+    font-weight: bold;
+    font-size: 90%;
+    border-color: none;
+    border-radius: 150px;
+    border: dashed;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 5s all;
+}
+
+.enviar:hover {
+    background: violet;
+}
+
+
+table {
+    margin: 1px 0 50px;
+}
+
+thead {
+    background: #350101;
+    color: white;
+    font-weight: bold;
+}
+
+td,
+th {
+    border: 10px solid #380474;
+    padding: 30px 15px;
+}
+
+
+nav li {
+    display: flow-root;
+    text-align: left;
+    width: 30;
+    vertical-align: auto;
+    background: #f70808;
+    margin: 10% 20.5%;
+    padding: 60px 30px;
+    box-sizing: border-box;
+}
+
+main {
+    width: 940px;
+    margin: 40px 0;
+}
+
+form {
+    margin: 40px 0;
+}
+
+form label {
+    display: block;
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+form input {
+    display: block;
+    margin: 0 0 20px;
+    padding: 10px 20px;
+    width: 50%;
+}
+
+form input,
+form textarea {
+    display: block;
+    margin: 0 0 20px;
+    padding: 10px 20px;
+    width: 50%;
+}
+
+form label,
+form p {
+    display: block;
+    text-align: left;
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+
+/* Etapa em construção para colocar DO video retirado do youtube na pasta do trabalho */
+
+.titulo-principal {
+    text-align: center;
+    font-size: 5em;
+    margin: 0 0 1em;
+}
+
+
+i u {
+    color: rgb(20, 190, 119);
+}
+
+.mapa {
+    text-align: center;
+    padding: 3em 30px;
+    background: linear-gradient(violet, gold, blue, greenyellow);
+}
+
+
+
+nav li {
+    display: flow-root;
+    text-align: left;
+    width: 5;
+    background: radial-gradient(yellow, pink, red, blue, greenyellow);
+    margin: 5% 1%;
+    padding: 30px 15px;
+    box-sizing: border-box;
+}
+
+h3 {
+    text-align: center;
+    border-radius: 50%;
+    font-weight: 100;
+    height: 100;
+}
+
+
+/* quero deixar mais largo aS foto e já tentei todas as opções*/
+
+
+
+/* QUAIS AS SUGESTOES DE MELHORIAS NO CSS?*/
+
+
+/* usando uma cor diferente para cada nivel de título: h1, h2, h3, ....*/
+/* usar classe para os seus títulos */
+
+
+.bg-titulo-principal {
+    background: #cac7f3;
+    /* Aquele roxo/azul do H1 */
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.bg-titulo-escopo {
+    background: #ee77e4;
+    /* O rosa do H2 */
+    text-align: center;
+    border-radius: 50%;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.bg-titulo-neuro {
+    background: #e3f11e;
+    /* O amarelo do H3 */
+    text-align: center;
+    border-radius: 50%;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.bg-titulo-condicoes {
+    background: #f05d69;
+    /* O vermelho do H4 */
+    text-align: center;
+    border-radius: 50%;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+
+/* 2  - Alinhamento dos parágrafos */
+
+/*  Você alinhou quase todos os parag'rafos é melhor criar uma classe para isso */
+
+.texto-conteudo {
+    text-align: left;
+}
+
+/* 3 -   Tamanho das imagens */
+/* Voce colocou em todos os banners com o atributo style dentro das tags. E melhor criar uma classe para isso */
+
+.imagem-banner {
+    height: 800px;
+    object-fit: cover;
+    
+    /* Essa propriedade evita que a imagem fique distorcida ou esticada */
+}
+
+
+
+/* ==================== ESTILIZAÇÃO DO FOOTER ==================== */
+
+footer {
+    text-align: center;
+    background: url("CORDOES_PCD.jpg");
+    padding: 100px;
+    box-sizing: border-box;
+    color: #ffffff;
+}
+
+
+/* Controla o tamanho real e saudável da imagem no rodapé */
+.footer-logo {
+    width: 150px;
+    /* Define uma largura máxima realista para a foto/logo */
+    height: auto;
+    /* Mantém a proporção da imagem sem distorcer */
+    margin-bottom: 20px;
+    /* Cria um espaço entre a imagem e o texto de copyright */
+}
+
+/* Ajusta o texto do copyright de 80px para um tamanho legível e profissional */
+.copyright {
+    color: red;
+    /* Mantém o texto visível sobre o fundo escuro */
+    font-size: 16px;
+    /* Tamanho padrão e adequado para rodapés de sites */
+    margin: 0;
+    /* Remove margens padrão que possam desalinhá-lo */
+}
+ 
+.bg-titulo-principal { text-align: center; font-size: 2em;
+                    margin: 0 0 1em; clear: left; color: rgb(0, 0, 10);
+}
+
+.imagem-banner { 
+    width: 60%; 
+    opacity: 0.3; 
+    transition: 400ms; 
+    box-shadow: 10px 10px 5px 20px #d60a0a, -10px -10px yellow, -20px 20px 20px rgba(255, 0, 0, 0.5);
+}
+
+.imagem-banner:hover {
+    opacity: 1;
+}
